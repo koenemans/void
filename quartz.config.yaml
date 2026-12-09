@@ -1,3 +1,4 @@
+extends: default
 plugins:
   - source: "@quartz-community/content-meta"
     enabled: true
